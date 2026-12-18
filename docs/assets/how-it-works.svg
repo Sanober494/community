@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="470" viewBox="0 0 1400 470">
+<defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#b45309"/></marker></defs>
+<rect width="1400" height="470" fill="#ffffff"/>
+<text x="30" y="40" font-size="26" font-weight="800" fill="#b45309" font-family="Helvetica, Arial, sans-serif">Rawi: how it works</text>
+<text x="30" y="64" font-size="14" fill="#4b5563" font-family="Helvetica, Arial, sans-serif">Every product tells its maker&#x27;s story. (Demo uses sample makers and Rawis.)</text>
+<rect x="30.0" y="100" width="231.2" height="210" rx="14" fill="#fff7ed" stroke="#b45309" stroke-width="2"/>
+<circle cx="60.0" cy="130" r="18" fill="#b45309"/>
+<text x="60.0" y="136" text-anchor="middle" font-size="18" font-weight="800" fill="#fff" font-family="Helvetica, Arial, sans-serif">1</text>
+<text x="88.0" y="128" font-size="17" font-weight="700" fill="#b45309" font-family="Helvetica, Arial, sans-serif">Scan the QR</text>
+<text x="44.0" y="178" font-size="14" fill="#1f2937" font-family="Helvetica, Arial, sans-serif">A sticker on a product or</text>
+<text x="44.0" y="197" font-size="14" fill="#1f2937" font-family="Helvetica, Arial, sans-serif">stall opens the maker&#x27;s page.</text>
+<text x="44.0" y="216" font-size="14" fill="#1f2937" font-family="Helvetica, Arial, sans-serif">Arabic or English.</text>
+<line x1="265.2" y1="205.0" x2="301.2" y2="205.0" stroke="#b45309" stroke-width="3" marker-end="url(#a)"/>
+<rect x="307.2" y="100" width="231.2" height="210" rx="14" fill="#fff7ed" stroke="#b45309" stroke-width="2"/>
+<circle cx="337.2" cy="130" r="18" fill="#b45309"/>
+<text x="337.2" y="136" text-anchor="middle" font-size="18" font-weight="800" fill="#fff" font-family="Helvetica, Arial, sans-serif">2</text>
+<text x="365.2" y="128" font-size="17" font-weight="700" fill="#b45309" font-family="Helvetica, Arial, sans-serif">Hear the maker</text>
+<text x="321.2" y="178" font-size="14" fill="#1f2937" font-family="Helvetica, Arial, sans-serif">A 60-second story in the</text>
+<text x="321.2" y="197" font-size="14" fill="#1f2937" font-family="Helvetica, Arial, sans-serif">maker&#x27;s voice, recorded with</text>
+<text x="321.2" y="216" font-size="14" fill="#1f2937" font-family="Helvetica, Arial, sans-serif">consent.</text>
+<line x1="542.4" y1="205.0" x2="578.4" y2="205.0" stroke="#b45309" stroke-width="3" marker-end="url(#a)"/>
+<rect x="584.4" y="100" width="231.2" height="210" rx="14" fill="#fff7ed" stroke="#b45309" stroke-width="2"/>
+<circle cx="614.4" cy="130" r="18" fill="#b45309"/>
+<text x="614.4" y="136" text-anchor="middle" font-size="18" font-weight="800" fill="#fff" font-family="Helvetica, Arial, sans-serif">3</text>
+<text x="642.4" y="128" font-size="17" font-weight="700" fill="#b45309" font-family="Helvetica, Arial, sans-serif">Collect stamps</text>
+<text x="598.4" y="178" font-size="14" fill="#1f2937" font-family="Helvetica, Arial, sans-serif">Each maker visited adds a</text>
+<text x="598.4" y="197" font-size="14" fill="#1f2937" font-family="Helvetica, Arial, sans-serif">stamp, credited to the Rawi</text>
+<text x="598.4" y="216" font-size="14" fill="#1f2937" font-family="Helvetica, Arial, sans-serif">who guided you.</text>
+<line x1="819.5999999999999" y1="205.0" x2="855.5999999999999" y2="205.0" stroke="#b45309" stroke-width="3" marker-end="url(#a)"/>
+<rect x="861.5999999999999" y="100" width="231.2" height="210" rx="14" fill="#fff7ed" stroke="#b45309" stroke-width="2"/>
+<circle cx="891.5999999999999" cy="130" r="18" fill="#b45309"/>
+<text x="891.5999999999999" y="136" text-anchor="middle" font-size="18" font-weight="800" fill="#fff" font-family="Helvetica, Arial, sans-serif">4</text>
+<text x="919.5999999999999" y="128" font-size="17" font-weight="700" fill="#b45309" font-family="Helvetica, Arial, sans-serif">Order or unlock</text>
+<text x="875.5999999999999" y="178" font-size="14" fill="#1f2937" font-family="Helvetica, Arial, sans-serif">Order directly, or unlock the</text>
+<text x="875.5999999999999" y="197" font-size="14" fill="#1f2937" font-family="Helvetica, Arial, sans-serif">Season Box with five stamps.</text>
+<line x1="1096.8" y1="205.0" x2="1132.8" y2="205.0" stroke="#b45309" stroke-width="3" marker-end="url(#a)"/>
+<rect x="1138.8" y="100" width="231.2" height="210" rx="14" fill="#fff7ed" stroke="#b45309" stroke-width="2"/>
+<circle cx="1168.8" cy="130" r="18" fill="#b45309"/>
+<text x="1168.8" y="136" text-anchor="middle" font-size="18" font-weight="800" fill="#fff" font-family="Helvetica, Arial, sans-serif">5</text>
+<text x="1196.8" y="128" font-size="17" font-weight="700" fill="#b45309" font-family="Helvetica, Arial, sans-serif">Stay connected</text>
+<text x="1152.8" y="178" font-size="14" fill="#1f2937" font-family="Helvetica, Arial, sans-serif">Opt in on WhatsApp for</text>
+<text x="1152.8" y="197" font-size="14" fill="#1f2937" font-family="Helvetica, Arial, sans-serif">harvest drops and invitations</text>
+<text x="1152.8" y="216" font-size="14" fill="#1f2937" font-family="Helvetica, Arial, sans-serif">to return.</text>
+<rect x="30.0" y="350" width="433.3333333333333" height="92" rx="10" fill="#f9fafb" stroke="#d1d5db"/>
+<text x="44.0" y="376" font-size="14" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">Money stays local</text>
+<text x="44.0" y="396" font-size="13" fill="#374151" font-family="Helvetica, Arial, sans-serif">85% to maker and Rawi, 10% platform, 5% youth fund. Example:</text>
+<text x="44.0" y="413" font-size="13" fill="#374151" font-family="Helvetica, Arial, sans-serif">AED 120 order = AED 102 / 12 / 6.</text>
+<rect x="483.3333333333333" y="350" width="433.3333333333333" height="92" rx="10" fill="#f9fafb" stroke="#d1d5db"/>
+<text x="497.3333333333333" y="376" font-size="14" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">Youth role</text>
+<text x="497.3333333333333" y="396" font-size="13" fill="#374151" font-family="Helvetica, Arial, sans-serif">Rawis guide 90-minute routes, record stories and earn per</text>
+<text x="497.3333333333333" y="413" font-size="13" fill="#374151" font-family="Helvetica, Arial, sans-serif">guest.</text>
+<rect x="936.6666666666666" y="350" width="433.3333333333333" height="92" rx="10" fill="#f9fafb" stroke="#d1d5db"/>
+<text x="950.6666666666666" y="376" font-size="14" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">Off-season</text>
+<text x="950.6666666666666" y="396" font-size="13" fill="#374151" font-family="Helvetica, Arial, sans-serif">Seasonal drops: date harvest, honey, Ramadan boxes.</text>
+</svg>
